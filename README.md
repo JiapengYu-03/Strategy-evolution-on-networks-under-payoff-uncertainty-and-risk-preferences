@@ -1,9 +1,9 @@
-# Strategy evolution on networks  under payoff uncertainty and risk preference
+# Strategy evolution on networks  under payoff uncertainty and risk preferences
 
 DESCRIPTION
 -----------
 
-This is a Matlab program designed for calculating the benefit-to-cost ratio of any networks under payoff uncertainty and risk preference. 
+This is a Matlab program designed for calculating the benefit-to-cost ratio of any networks under payoff uncertainty and risk preferences. 
 
 FILE
 -----
@@ -16,7 +16,7 @@ Crucial functions:
 
 --f_cal_remeet_time_four: function to calculate four-dimensional coalescence time for any network.
 
---f_get_bcratio_average: function to calculate the critical benefit-to-cost ratio of any networks under payoff uncertainty and risk preference.
+--f_get_bcratio_average: function to calculate the critical benefit-to-cost ratio of any networks under payoff uncertainty and risk preferences.
 
 An important example is provided to show the calculation of the critical benefit-to-cost ratio of a given complete graph:
 
